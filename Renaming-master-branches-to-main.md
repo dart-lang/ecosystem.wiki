@@ -1,5 +1,7 @@
 Many of our repos currently use `master` as the name of the default branch; over time we'd like to have them instead use `main` as the name of the default branch.
 
+### Renaming master to main
+
 The work per-repo is fairly modest. For people who want to take this on for a repo, here are the steps:
 
 - pre-announce the move (as a GitHub issue or as a communication to the active user group)
@@ -8,7 +10,11 @@ The work per-repo is fairly modest. For people who want to take this on for a re
 - for google3, in `third_party/dart/<packageName>/copy.bara.sky`, update the name of the branch that we sync to (`branch = "main"`)
 - message to users that the change was made and how to update any local checkouts
 
-GitHub's doc for this are here: [renaming a branch](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/renaming-a-branch). After the rename, people with local checkouts will need to run:
+GitHub's doc for this are here: [renaming a branch](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/renaming-a-branch).
+
+### Updating a local checkout
+
+After a rename, people with local checkouts will need to run:
 
 ```
 git branch -m master main
@@ -17,4 +23,4 @@ git branch -u origin/main main
 git remote set-head origin -a
 ```
 
-The GitHub UI will prompt them to do that the next time they visit the repo page.
+The GitHub UI will prompt users with the above steps the next time they visit the repo page.
