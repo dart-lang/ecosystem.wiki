@@ -2,11 +2,11 @@ Many of our repos currently use `master` as the name of the default branch; over
 
 ### Renaming master to main
 
-The work per-repo is fairly modest. For people who want to take this on for a repo, here are the steps:
+The work per-repo is fairly modest. For people who want to take this on, here are the steps:
 
 - pre-announce the move (as a GitHub issue or as a communication to the active user group)
 - use the rename branch feature to rename `master` to `main`; this is available from the `<org>/<repo>/branches` page. If you do not have rights to rename the `master` branch, ping @devoncarew or @athomas
-- update references to the old branch name (generally in the workflow files in `.github/workflows`)
+- update references to the old branch name (generally in the `.github/workflows` workflow files)
 - for google3, in `third_party/dart/<packageName>/copy.bara.sky`, update the name of the branch that we sync to (`branch = "main"`)
 - message to users that the change was made and how to update any local checkouts
 
