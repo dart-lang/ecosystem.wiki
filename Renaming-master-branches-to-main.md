@@ -10,7 +10,7 @@ The work per-repo is fairly modest. For people who want to take this on for a re
 - for google3, in `third_party/dart/<packageName>/copy.bara.sky`, update the name of the branch that we sync to (`branch = "main"`)
 - message to users that the change was made and how to update any local checkouts
 
-GitHub's doc for this are here: [renaming a branch](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/renaming-a-branch). In-lined from there "When you rename a branch on GitHub.com, any URLs that contain the old branch name are automatically redirected to the equivalent URL for the renamed branch. Branch protection policies are also updated, as well as the base branch for open pull requests (including those for forks) and draft releases."
+GitHub's doc for this are here: [renaming a branch](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/renaming-a-branch). In-lined from there: "when you rename a branch on GitHub.com, any URLs that contain the old branch name are automatically redirected to the equivalent URL for the renamed branch. Branch protection policies are also updated, as well as the base branch for open pull requests (including those for forks) and draft releases."
 
 ### Updating a local checkout
 
