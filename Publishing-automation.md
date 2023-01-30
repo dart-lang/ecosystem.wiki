@@ -16,3 +16,8 @@ When contributing to packages that use our publishing validation and automation 
   a new stable version, a repo maintainer will tag that commit with the pubspec
   version (e.g., `v1.2.3`); that tag event will trigger the `Publish` bot to
   publish a new version of the package to pub.dev
+
+## More publishing conventions
+
+For more information on dart-lang package publishing and maintenance conventions,
+see https://github.com/dart-lang/sdk/wiki/External-Package-Maintenance.
