@@ -17,6 +17,11 @@ When contributing to packages that use our publishing validation and automation 
   version (e.g., `v1.2.3`); that tag event will trigger the `Publish` bot to
   publish a new version of the package to pub.dev
 
+If the `dart pub publish --dry-run` step is failing during PR validation, and
+it's for a reason that could legitimately be ignored (publishing using a
+pre-release SDK?), repo committers can add the `publish-ignore-warnings` label
+to the PR in order to ignore failures from a publishing dry-run. 
+
 ## More publishing conventions
 
 For more information on dart-lang package publishing and maintenance conventions,
