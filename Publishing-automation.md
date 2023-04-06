@@ -27,7 +27,7 @@ to the PR in order to ignore failures from a publishing dry-run.
 For more information on dart-lang package publishing and maintenance conventions,
 see https://github.com/dart-lang/sdk/wiki/External-Package-Maintenance.
 
-## For committers - publishing a release
+## For committers: publishing a release
 
 Once a new release is ready to go - the latest bits have landed in the default branch -
 it can be published by tagging the commit with a well-formed tag. Generally this is in
@@ -41,8 +41,8 @@ The 2nd way to publish is by creating a github release (see the `/releases` url 
 repo; e.g., https://github.com/dart-lang/tools/releases). Creating a new release there
 will tag the commit as a by-product, which will trigger a release. To create a release:
 
-- go to the https://github.com/<org>/<repo>/releases url
+- go to the `https://github.com/<org>/<repo>/releases` url
 - click 'draft a new release'
 - in 'choose tag', enter the tag of the correct publishing tag (you'll be creating a new tag)
-- in 'release title', enter the same text as the tag (by convention; anything could go in here)
-- in 'describe this release', enter the portion if the changelog entry for this release
+- in 'release title', enter the same text as the tag (by convention; this area is free-form)
+- in 'describe this release', enter the portion of the changelog entry for this release
