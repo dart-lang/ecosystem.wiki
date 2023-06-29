@@ -29,6 +29,9 @@ see https://github.com/dart-lang/sdk/wiki/External-Package-Maintenance.
 
 ## For committers: publishing a release
 
+> TLDR: After merging a PR, create a new GitHub release to publish it. This is best done
+using the link that firehose creates in the 'Package publishing' comment.
+
 Once a new release is ready to go - the latest bits have landed in the default branch -
 it can be published by tagging the commit with a well-formed tag. Generally this is in
 the form of `package_name-v1.2.3`; the publishing automation will indicate the correct
@@ -46,3 +49,8 @@ will tag the commit as a by-product, which will trigger a release. To create a r
 - in 'choose tag', enter the tag of the correct publishing tag (you'll be creating a new tag)
 - in 'release title', enter the same text as the tag (by convention; this area is free-form)
 - in 'describe this release', enter the portion of the changelog entry for this release
+
+Firehose will create a hyperlink in it's comment on the PR with all the release information
+filled out. After the PR is merged - and we're ready to publish - it is highly recommended to
+use this link to create the release (instead of manually filling in the information). This
+helps make our releases more standardized and less error-prone.
