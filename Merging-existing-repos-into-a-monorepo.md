@@ -35,7 +35,10 @@ Steps taken for a sample `graphs` repo and target `tools` monorepo:
 12. Copy the list of renamed tags into a comment on the PR.
 13. Create a pull request and get it reviewed. Do not submit through the github UI, since it does not allow a fast forward merge.
     1. If there are changes required, back out and start over (it's OK to force push to the PR branch)
-14. Disable squash-only in GitHub settings, and merge with a fast forward merge to the main branch, enable squash-only in GitHub settings.
+14. Merging the PR:
+    - Update the repo PR merge settings to enable "Allow merge commits"
+    - Merge with a fast forward merge to the main branch ("Create a merge commit"); __do not__ squash and merge
+    - Update the repo PR merge settings to only "Allow squash merging"
 15. Push tags to github
 16. Follow up with a PR adding links to the top-level readme table.
 17. Add a commit to https://github.com/dart-lang/graphs/ with it's readme pointing to this repo
