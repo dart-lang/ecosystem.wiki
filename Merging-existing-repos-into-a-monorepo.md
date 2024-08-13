@@ -1,4 +1,8 @@
-Instructions in-lined from https://github.com/dart-lang/tools/pull/100.
+Note that the below steps have been automated by the tool in https://github.com/mosuem/merger.
+
+---
+
+(Instructions in-lined from https://github.com/dart-lang/tools/pull/100.)
 
 Steps taken for a sample `graphs` repo and target `tools` monorepo:
 
