@@ -1,4 +1,5 @@
-Note that the below steps have been automated by the tool in https://github.com/mosuem/merger.
+> [!NOTE] 
+> The below steps have been automated by the tool in https://github.com/mosuem/merger.
 
 ---
 
