@@ -1,17 +1,36 @@
-> [!NOTE] 
-> The below steps have been automated by the tool in https://github.com/mosuem/merger.
+1. Get git-filter-repo
+`git clone git@github.com:newren/git-filter-repo.git`
+2. Fresh clone of repo that needs to be merged into a mono repo: \
+`dart-lang $ git clone git@github.com:dart-lang/graphs.git`
+
+### Automatic steps using [package:trebuchet](https://github.com/dart-lang/ecosystem/tree/main/pkgs/trebuchet):
+
+3. Check that the local monorepo is in a fresh state.
+4. Run
+```
+git clone git@github.com:dart-lang/ecosystem.git
+cd ecosystem/pkgs/trebuchet
+dart run bin/trebuchet.dart \
+--input-name graphs \
+--branch-name master \
+--input-path ~/projects/graphs/ \
+--target tools \
+--target-path ~/projects/tools/ \
+--git-filter-repo ~/tools/git-filter-repo \
+--dry-run
+```
+5. Do the same without the dry-run.
+6. Execute the remaining steps shown in the terminal.
 
 ---
 
+
+### Manual steps:
 (Instructions in-lined from https://github.com/dart-lang/tools/pull/100.)
 
 Steps taken for a sample `graphs` repo and target `tools` monorepo:
 
-1. Get git-filter-repo: \
-`newren $ git clone git@github.com:newren/git-filter-repo.git`
-2. Add `git-filter-repo` to `PATH`.
-3. Fresh clone of repo that needs to be merged into a mono repo: \
-`dart-lang $ git clone git@github.com:dart-lang/graphs.git`
+3. Add `git-filter-repo` to `PATH`.
 4. Destructively rewrite the history of the repository to be in `pkgs/package_name`: \
 `graphs $ git filter-repo --path-rename :pkgs/graphs/`
 5. Destructively prefix all the tags: \
