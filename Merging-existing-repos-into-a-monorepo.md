@@ -1,5 +1,5 @@
 1. Get git-filter-repo
-`git clone git@github.com:newren/git-filter-repo.git`
+`git clone https://github.com/newren/git-filter-repo.git`
 2. Fresh clone of repo that needs to be merged into a mono repo: \
 `dart-lang $ git clone git@github.com:dart-lang/graphs.git`
 
