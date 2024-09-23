@@ -11,13 +11,13 @@
 git clone git@github.com:dart-lang/ecosystem.git
 cd ecosystem/pkgs/trebuchet
 dart run bin/trebuchet.dart \
---input-name graphs \
---branch-name master \
---input-path ~/projects/graphs/ \
---target tools \
---target-path ~/projects/tools/ \
---git-filter-repo ~/tools/git-filter-repo \
---dry-run
+  --input-name graphs \
+  --branch-name master \
+  --input-path ~/projects/graphs/ \
+  --target tools \
+  --target-path ~/projects/tools/ \
+  --git-filter-repo ~/tools/git-filter-repo \
+  --dry-run
 ```
 5. Do the same without the dry-run.
 6. Execute the remaining steps shown in the terminal.
